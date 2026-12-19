@@ -1,5 +1,11 @@
 # 1.1 Algorithms
 
+## Lesson status
+
+- **Status:** In lesson
+- **Started:** Not recorded
+- **Completed:** Not completed
+
 ## Learning goal
 
 By the end of this lesson, you should be able to:
@@ -21,6 +27,18 @@ By the end of this lesson, you should be able to:
 - **Termination**: a guarantee that the algorithm reaches a stop state.
 - **Correctness**: a proof or demonstration that output is appropriate for
   every valid input.
+
+## Before reading
+
+Before tracing or coding, try to answer these questions:
+
+- What is the problem in plain words?
+- What information is given at the start?
+- What result is needed at the end?
+- What operation can safely move toward that result?
+
+We will not solve this lesson from the formal words alone.  Start with the
+Euclid example, then add definitions once the example makes sense.
 
 ## The main idea
 
@@ -76,6 +94,18 @@ gcd(a, b) = gcd(b, a % b)
 For this reason, every replacement keeps the answer unchanged.  When `b`
 becomes zero, `gcd(a, 0)` is `a`, so the remaining value is the GCD.
 
+## Common misconceptions
+
+- **An algorithm and a program are the same thing.**
+  - The algorithm is the general method.  A Python function is one way of
+    expressing that method.
+- **Testing many inputs proves every input is correct.**
+  - Tests give useful evidence.  A proof or a clear invariant explains why
+    correctness should hold across all valid inputs.
+- **A loop that has an example is guaranteed to terminate.**
+  - The example is evidence, but an argument is needed to explain why the
+    stopping condition must eventually be reached.
+
 ## Program versus algorithm
 
 The algorithm is the sequence of replacements.  The Python function:
@@ -99,3 +129,12 @@ Answer without looking back:
 3. Why does the Euclidean algorithm terminate?
 4. Why does `gcd(a, b) = gcd(b, a % b)` matter?
 5. What is the difference between tracing and testing?
+
+## Your turn
+
+Before seeing another implementation:
+
+1. Explain, in your own words, why replacing `(48, 18)` with `(18, 12)` is
+   useful.
+2. Trace `gcd(21, 14)` in a table.
+3. State one reason the trace cannot continue forever.

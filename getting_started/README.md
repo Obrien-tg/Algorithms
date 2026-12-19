@@ -19,6 +19,10 @@ A useful study session has three parts:
 
 - Ask for an explanation before requesting code.
 - Trace a small example with pencil and paper or a table.
+- Predict the behavior of a loop or implementation before running it.
+- Attempt the smallest independent step before requesting a solution.
+- Write the test or expected result before the implementation when practical.
+- Record a misconception when one appears, even if it later proves to be minor.
 - Implement a first version, even if it is imperfect.
 - Add comments that explain purpose, assumptions, and invariants.
 - Test success cases, edge cases, and invalid inputs.

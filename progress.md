@@ -11,7 +11,7 @@ Status values:
 
 | Section | Status | Book pages | Notes |
 |---|---|---:|---|
-| 1.1 Algorithms | Not started |  | |
+| 1.1 Algorithms | In lesson |  | Repository setup complete; first lesson ready |
 | 1.2.1 Mathematical induction | Not started |  | |
 | 1.2.2 Numbers, powers, and logarithms | Not started |  | |
 | 1.2.3 Sums and products | Not started |  | |

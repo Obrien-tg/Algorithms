@@ -42,6 +42,10 @@ teacher should provide the smallest hint that enables progress.
 - Exercises are not marked complete merely because code runs.
 - A topic is complete when the student can explain it, trace it, and implement
   it independently.
+- Lessons begin with goals and vocabulary before formal explanations.
+- Student attempts come before complete solutions.
+- Misconceptions are recorded with their corrections.
+- Lesson status and completion evidence are recorded in `progress.md`.
 
 ## Progress
 
